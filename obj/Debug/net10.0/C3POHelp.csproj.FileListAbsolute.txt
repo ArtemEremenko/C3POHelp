@@ -1,0 +1,14 @@
+F:\Education\C3POHelp\bin\Debug\net10.0\C3POHelp.exe
+F:\Education\C3POHelp\bin\Debug\net10.0\C3POHelp.deps.json
+F:\Education\C3POHelp\bin\Debug\net10.0\C3POHelp.runtimeconfig.json
+F:\Education\C3POHelp\bin\Debug\net10.0\C3POHelp.dll
+F:\Education\C3POHelp\bin\Debug\net10.0\C3POHelp.pdb
+F:\Education\C3POHelp\obj\Debug\net10.0\C3POHelp.GeneratedMSBuildEditorConfig.editorconfig
+F:\Education\C3POHelp\obj\Debug\net10.0\C3POHelp.AssemblyInfoInputs.cache
+F:\Education\C3POHelp\obj\Debug\net10.0\C3POHelp.AssemblyInfo.cs
+F:\Education\C3POHelp\obj\Debug\net10.0\C3POHelp.csproj.CoreCompileInputs.cache
+F:\Education\C3POHelp\obj\Debug\net10.0\C3POHelp.dll
+F:\Education\C3POHelp\obj\Debug\net10.0\refint\C3POHelp.dll
+F:\Education\C3POHelp\obj\Debug\net10.0\C3POHelp.pdb
+F:\Education\C3POHelp\obj\Debug\net10.0\C3POHelp.genruntimeconfig.cache
+F:\Education\C3POHelp\obj\Debug\net10.0\ref\C3POHelp.dll
