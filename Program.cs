@@ -1,4 +1,5 @@
-﻿using C3POHelp;
+﻿using System.Net;
+using C3POHelp;
 
 internal class Program
 {
@@ -23,9 +24,35 @@ internal class Program
 
         TransferService service = new TransferService();
 
-        bool resultOfOperation = service.Transfer(from, to, 70);
+        TransferStatus status = service.Transfer(from, to, 1);
 
-        Console.WriteLine($", {resultOfOperation}");
-        Console.WriteLine($"{to.Balance}, {from.Balance}");
+        switch (status)
+        {
+            case TransferStatus.Success:
+                System.Console.WriteLine("Great! The money has been sent.");
+                break;
+            case TransferStatus.InsufficientFunds:
+                System.Console.WriteLine("Sorry, you don't have enough money.");
+                break;
+            case TransferStatus.AccountBlocked:
+                System.Console.WriteLine("Action denied. One of the accounts is blocked.");
+                break;
+            case TransferStatus.InvalidAmount:
+                System.Console.WriteLine("Invalid amount specified.");
+                break;
+            case TransferStatus.InvalidInput:
+                System.Console.WriteLine("Invalid input data (null reference).");
+                break;
+            case TransferStatus.DailyLimitExceeded:
+                System.Console.WriteLine("OMG it is too much man! Please stop for today.");
+                break;
+
+            default:
+                System.Console.WriteLine("An unknown error occurred.");
+                break;
+        }
+
+        Console.WriteLine($"{from.Balance} -> {to.Balance}");
+        //Console.WriteLine($"{status}");
     }
 }

@@ -2,21 +2,16 @@ namespace C3POHelp;
 
 public class TransferService
 {
-    public bool Transfer(BankAccount from, BankAccount to, decimal amount)
+    public TransferStatus Transfer(BankAccount from, BankAccount to, decimal amount)
     {
-        if (from != null && to != null && !from.IsBlocked && !to.IsBlocked && amount > 0)
-        {
-            if (from.Balance >= amount)
-            {
-                from.Withdraw(amount);
-                to.Deposit(amount);
-                return true;
-            }
-            else
-            {
-                return false;
-            }
-        }
-        return false;
+        if (from == null || to == null) return TransferStatus.InvalidInput;
+        if (from.IsBlocked || to.IsBlocked) return TransferStatus.AccountBlocked;
+        if (amount <= 0) return TransferStatus.InvalidAmount;
+        if (amount > from.Balance) return TransferStatus.InsufficientFunds;
+        if (from.IsDailyLimitExceeded) return TransferStatus.DailyLimitExceeded;
+
+        from.Withdraw(amount);
+        to.Deposit(amount);
+        return TransferStatus.Success;
     }
 }
