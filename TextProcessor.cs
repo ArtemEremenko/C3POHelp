@@ -2,7 +2,6 @@ namespace C3POHelp;
 
 public class TextProcessor
 {
-
     public string ToUpper(string text)
     {
         return text.ToUpper();

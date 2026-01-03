@@ -1,5 +1,4 @@
-﻿using System.Net;
-using C3POHelp;
+﻿using C3POHelp;
 
 internal class Program
 {
@@ -22,29 +21,46 @@ internal class Program
         BankAccount from = new BankAccount(200);
         BankAccount to = new BankAccount(50);
 
+        from.DailyLimitExceeded(0);
+
         TransferService service = new TransferService();
 
-        TransferStatus status = service.Transfer(from, to, 1);
+        OperationResult result = service.Transfer(from, to, 5000);
 
-        switch (status)
+        var status = result.Status;
+        var transactoinAmount = result.TransactoinAmount;
+
+        /*System.Console.WriteLine(
+            $"We try to do something. Status is {status}. Transactoin amount is {transactoinAmount}"
+        );*/
+
+        switch (result.Status)
         {
             case TransferStatus.Success:
-                System.Console.WriteLine("Great! The money has been sent.");
+                System.Console.WriteLine(
+                    $"Great! The money has been sent. Status is {status}. Transactoin amount is {transactoinAmount}"
+                );
                 break;
             case TransferStatus.InsufficientFunds:
-                System.Console.WriteLine("Sorry, you don't have enough money.");
+                System.Console.WriteLine(
+                    $"Sorry, you don't have enough money. Status is {status}. Transactoin amount is {transactoinAmount}"
+                );
                 break;
             case TransferStatus.AccountBlocked:
                 System.Console.WriteLine("Action denied. One of the accounts is blocked.");
                 break;
             case TransferStatus.InvalidAmount:
-                System.Console.WriteLine("Invalid amount specified.");
+                System.Console.WriteLine(
+                    $"Invalid amount specified. Status is {status}. Transactoin amount is {transactoinAmount}"
+                );
                 break;
             case TransferStatus.InvalidInput:
                 System.Console.WriteLine("Invalid input data (null reference).");
                 break;
             case TransferStatus.DailyLimitExceeded:
-                System.Console.WriteLine("OMG it is too much man! Please stop for today.");
+                System.Console.WriteLine(
+                    $"OMG it is too much man! Please stop for today. Status is {status}. Transactoin amount is {transactoinAmount}"
+                );
                 break;
 
             default:

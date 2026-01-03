@@ -5,6 +5,7 @@ public class BankAccount
     private decimal _balance;
     private bool _isBlocked;
     private bool _isDailyLimitExceeded;
+
     public BankAccount(decimal initialBalance)
     {
         _balance = initialBalance > 0 ? initialBalance : 0;
@@ -13,32 +14,33 @@ public class BankAccount
 
     public decimal Balance
     {
-        get
-        {
-            return _balance;
-        }
+        get { return _balance; }
     }
 
     public bool IsBlocked
     {
-        get
-        {
-            return _isBlocked;
-        }
+        get { return _isBlocked; }
     }
 
     public bool IsDailyLimitExceeded
     {
-        get
+        get { return _isDailyLimitExceeded; }
+    }
+
+    public void DailyLimitExceeded(int index)
+    {
+        if (index == 0)
         {
-            return _isDailyLimitExceeded;
+            _isDailyLimitExceeded = true;
         }
+        _isDailyLimitExceeded = false;
     }
 
     public void Block()
     {
         _isBlocked = true;
     }
+
     public void Unblock()
     {
         _isBlocked = false;
