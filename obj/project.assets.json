@@ -8,19 +8,19 @@
     "net10.0": []
   },
   "packageFolders": {
-    "C:\\Users\\ASUS TUF GAMING\\.nuget\\packages\\": {}
+    "C:\\Users\\Artem\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Education\\C3POHelp\\C3POHelp.csproj",
+      "projectUniqueName": "F:\\Education\\C3POHelp\\C3POHelp.csproj",
       "projectName": "C3POHelp",
-      "projectPath": "D:\\Education\\C3POHelp\\C3POHelp.csproj",
-      "packagesPath": "C:\\Users\\ASUS TUF GAMING\\.nuget\\packages\\",
-      "outputPath": "D:\\Education\\C3POHelp\\obj\\",
+      "projectPath": "F:\\Education\\C3POHelp\\C3POHelp.csproj",
+      "packagesPath": "C:\\Users\\Artem\\.nuget\\packages\\",
+      "outputPath": "F:\\Education\\C3POHelp\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\ASUS TUF GAMING\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\Artem\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -28,7 +28,6 @@
       ],
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {

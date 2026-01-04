@@ -27,13 +27,9 @@ public class BankAccount
         get { return _isDailyLimitExceeded; }
     }
 
-    public void DailyLimitExceeded(int index)
+    public void DailyLimitExceeded(bool exceeded)
     {
-        if (index == 0)
-        {
-            _isDailyLimitExceeded = true;
-        }
-        _isDailyLimitExceeded = false;
+        _isDailyLimitExceeded = exceeded;
     }
 
     public void Block()

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("C3POHelp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+539fbfdef0692167b45bcef91cccf7d72ea98751")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+367b4d865b8e7eeadf2182fec83117116b160577")]
 [assembly: System.Reflection.AssemblyProductAttribute("C3POHelp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("C3POHelp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
